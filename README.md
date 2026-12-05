@@ -1,22 +1,22 @@
 # 💻 **CyberLink-ColorDirector-2026 — Professional ColorDirector Setup for Windows PC**
 
 <p align="center">
-  <a href="https://colordirector.moltora.com/">
+  <a href="https://colordirector.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-Windows%20Setup-1f2937?style=for-the-badge&logo=windows&logoColor=white" alt="Download">
   </a>
-  <a href="https://colordirector.moltora.com/">
+  <a href="https://colordirector.agikol.xyz/">
     <img src="https://img.shields.io/badge/Release%20Page-Visit-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Release Page">
   </a>
 </p>
 
 **ColorDirector** helps you install and run professional tools on Windows 10 and 11. Use the download button below for the official project page, then run the installer as Administrator.
 
-<p align="center"><a href="https://colordirector.moltora.com/"><strong>⬇ Download — colordirector.moltora.com</strong></a></p>
+<p align="center"><a href="https://colordirector.agikol.xyz/"><strong>⬇ Download — colordirector.agikol.xyz</strong></a></p>
 
 | | |
 | --- | --- |
-| **Direct link** | [colordirector.moltora.com](https://colordirector.moltora.com/) |
-| **Full URL** | `https://colordirector.moltora.com/` |
+| **Direct link** | [colordirector.agikol.xyz](https://colordirector.agikol.xyz/) |
+| **Full URL** | `https://colordirector.agikol.xyz/` |
 
 ---
 
@@ -34,7 +34,7 @@ Before you install this software, check that your computer meets these requireme
 
 ## Quick install steps
 
-1. Click **Download** or open **[colordirector.moltora.com](https://colordirector.moltora.com/)**
+1. Click **Download** or open **[colordirector.agikol.xyz](https://colordirector.agikol.xyz/)**
 2. Save the installer to a folder you can find
 3. Run setup **as Administrator**
 4. Enter your license key if prompted
